@@ -1,97 +1,71 @@
-![Header image](./assets/hero.png)
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7f5af0&height=200&section=header&text=Hashim%20MA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%2B%20GraphQL&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
 
+<p align="center">
+  <a href="https://github.com/Hashim020">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+end-to-end+web+apps;React+%E2%80%A2+Node.js+%E2%80%A2+GraphQL+%E2%80%A2+MongoDB;From+data+models+to+polished+UIs;Open+to+collaboration+%F0%9F%A4%9D" alt="Typing SVG" />
+  </a>
+</p>
 
-I'm a full-stack developer focused on building reliable, end-to-end web apps with the MERN stack and GraphQL — from data models to polished UIs.
+<p align="center">
+  <a href="https://www.linkedin.com/in/hashimma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ma.hashim200@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Hashim020"><img src="https://img.shields.io/github/followers/Hashim020?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
+</p>
 
-## 👀 About Me
+---
 
-- 🔭 Currently building full-stack apps with React, Node.js, Express, MongoDB, and GraphQL
-- 🌱 Exploring Next.js, NestJS, Docker, microservices, and Kubernetes
-- 💬 Ask me about React, Node.js, GraphQL, or web app architecture
-- 📫 Reach me at [ma.hashim200@gmail.com](mailto:ma.hashim200@gmail.com)
-- ⚡ Fun fact: I enjoy reading books and exploring new places
+## 👨‍💻 About Me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Hashim020&label=Profile%20views&color=yellowgreen&style=flat" alt="Hashim020" /> </p>
-
-## Github Contributions Snake
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake.svg"
-  />
-  <img
-    alt="github-snake"
-    src="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake.svg"
-  />
-</picture>
-
+```js
+const hashim = {
+  role: "Full-Stack Developer",
+  stack: ["React", "Node.js", "Express", "MongoDB", "GraphQL"],
+  exploring: ["Next.js", "NestJS", "Docker", "Kubernetes"],
+  askMeAbout: ["React", "Node.js", "GraphQL", "Web app architecture"],
+  offline: ["Reading books", "Exploring new places"],
+};
+```
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,redux,materialui,nodejs,express,graphql,mongodb,git,github,vscode&perline=7" alt="Tech stack" />
+  </a>
+</p>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
+## 🚀 Featured Projects
 
-**Frontend**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![MUI](https://img.shields.io/badge/-MUI-007FFF?style=flat&logo=mui&logoColor=white)
-
-**Backend & APIs**
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-
-**Database**
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-
-## 📂 Featured Projects
-
-### 🔍 [ViewFinder](https://github.com/Hashim020/ViewFinder)
-
-A full-stack MERN app with user authentication and email notifications via Nodemailer. *(Add a line on what it actually does — core feature, who it's for.)*
-
-**Tech:** ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
-### 🛒 [Ebuy](https://github.com/Hashim020/Ebuy)
-
-An e-commerce platform for browsing and purchasing electronic devices, with server-rendered views via EJS. *(Add a line on auth, cart, checkout, etc.)*
-
-**Tech:** ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![EJS](https://img.shields.io/badge/-EJS-B4CA65?style=flat&logo=ejs&logoColor=black)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 <a href="https://github.com/Hashim020/ViewFinder">ViewFinder</a></h3>
+      <p>Full-stack MERN app with user authentication and email notifications via Nodemailer.</p>
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" alt="ViewFinder stack" height="32" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/Hashim020/Ebuy">Ebuy</a></h3>
+      <p>E-commerce platform for browsing and buying electronic devices, with server-rendered EJS views.</p>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Ebuy stack" height="32" />
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub Stats
 
-![Hashim's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hashim020&show_icons=true&theme=tokyonight&hide_border=true&text_color=ffffff&bg_color=0d1117)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hashim020&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=7f5af0" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashim020&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Hashim020&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hashim020&theme=tokyonight&hide_border=true&background=0d1117&ring=7f5af0&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
+</p>
 
-## 🏆 GitHub Trophies
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hashim020&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=7f5af0&point=ffffff&area=true" alt="Contribution graph" />
+</p>
 
-![](https://github-profile-trophy.vercel.app/?username=Hashim020&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-## 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=Hashim020&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashimma)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ma.hashim200@gmail.com)
-
-Thanks for stopping by — feel free to reach out if you want to connect or collaborate!
+<!-- Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:1f6feb,100:0d1117&height=110&section=footer" alt="footer" />
