@@ -11,6 +11,7 @@
   <a href="https://www.linkedin.com/in/hashimma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ma.hashim200@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Hashim020"><img src="https://img.shields.io/github/followers/Hashim020?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Hashim020&label=Profile%20views&color=7f5af0&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
