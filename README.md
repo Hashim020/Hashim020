@@ -55,17 +55,19 @@ const hashim = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hashim020&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=7f5af0" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashim020&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Hashim020&theme=tokyonight&hide_border=true&background=0d1117&ring=7f5af0&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hashim020&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=7f5af0&point=ffffff&area=true" alt="Contribution graph" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Hashim020/Hashim020/output/github-snake.svg" />
+</picture>
 
 <!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:1f6feb,100:0d1117&height=110&section=footer" alt="footer" />
