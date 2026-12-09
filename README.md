@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7f5af0&height=200&section=header&text=Hashim%20MA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%2B%20GraphQL&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7f5af0&height=200&section=header&text=Hashim%20MA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
 
 <p align="center">
   <a href="https://github.com/Hashim020">
